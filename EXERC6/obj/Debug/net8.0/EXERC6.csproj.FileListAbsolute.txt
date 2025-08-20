@@ -1,0 +1,14 @@
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\bin\Debug\net8.0\EXERC6.exe
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\bin\Debug\net8.0\EXERC6.deps.json
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\bin\Debug\net8.0\EXERC6.runtimeconfig.json
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\bin\Debug\net8.0\EXERC6.dll
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\bin\Debug\net8.0\EXERC6.pdb
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.AssemblyInfoInputs.cache
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.AssemblyInfo.cs
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.csproj.CoreCompileInputs.cache
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.dll
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\refint\EXERC6.dll
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.pdb
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\EXERC6.genruntimeconfig.cache
+C:\Users\geovanna59277586\Documents\SENAC\C#\LISTA 1 EXERCICIOS\EXERC6\obj\Debug\net8.0\ref\EXERC6.dll
